@@ -1,0 +1,31 @@
+# Update these with your own project title and name:
+title: "My Term Project"
+description: "Research question, data collection, transformation, and findings."
+author: "Your Name"
+
+# NOTE: `url` and `baseurl` are intentionally omitted!
+# GitHub Pages' built-in `jekyll-github-metadata` plugin automatically sets both
+# based on your forked repository's URL and name.
+
+plugins:
+  - jekyll-seo-tag
+  - jekyll-relative-links
+
+# Req 6: Practice exercises in `_exercises/` are combined onto `exercises.md`
+collections:
+  exercises:
+    output: false
+    sort_by: order
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: "default"
+
+# Stay visible in GitHub for grading, but stay out of the live website (`_site/`):
+exclude:
+  - README.md
+  - tools/
+  - scripts/
+  - data/

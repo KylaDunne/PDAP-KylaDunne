@@ -54,3 +54,23 @@ Everything in this project is edited directly on GitHub—you do **not** need to
    ---
 
    Write your notes in Markdown here...
+   ```
+5. Commit changes. It will automatically appear on your website's **6. Exercises** page.
+
+### Uploading data, scripts, or chart images
+1. Navigate into the target folder (for example `data/raw/`, `scripts/`, `tools/`, or `assets/images/`).
+2. Click **Add file → Upload files**, drag and drop your files, and click **Commit changes**.
+3. To update the findings table on your homepage, edit or replace `_data/findings_summary.csv` (making sure the column header names match what `index.md` expects).
+
+---
+
+## Troubleshooting Your Live Site
+
+* **"I committed a change, why didn't my website update yet?"**
+  Check the **Actions** tab. Builds take ~30–60 seconds, and your browser may also cache the old page (try a hard refresh: `Ctrl+Shift+R` or `Cmd+Shift+R`).
+* **"There is a red X in the Actions tab!"**
+  Click the failed workflow run to read the error message. The two most common culprits are:
+  1. Bad spacing/missing quotes in the `---` front matter at the top of a Markdown file or in `_config.yml`.
+  2. An unclosed Liquid tag (like forgetting `{% endfor %}`).
+* **"My chart image isn't showing up on `index.md`."**
+  Check that the filename and uppercase/lowercase spelling in `assets/images/` match your Markdown image link **exactly** (GitHub Pages is case-sensitive: `.PNG` is not the same as `.png`).
