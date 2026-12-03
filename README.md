@@ -78,6 +78,18 @@ Copy, paste, and modify this line of code, changing only the FILE NAME as approp
 ![Chart description]({{ '/assets/images/my-chart.png' | relative_url }})
 ```
 
+Copy, paste, and modify this line of code, chaning only the FILE NAME as appropriate, to embed a map:
+
+```
+{% include map.html
+   data="locations"
+   caption="Figure 2: Collection sites plotted from _data/locations.csv (click markers for details)." %}
+```
+
+Coordinate format: Coordinates must be decimal degrees (e.g., 45.4215, -75.6972, with negative signs for West/South)—not degrees/minutes/seconds (45°25'N). See the locations.csv file in the `_data` folder.
+
+Rows without coordinates: Any rows in the CSV that fail geocoding (blank or NA coordinates) are silently skipped on the map
+
 ---
 
 ## Going Further: Adding Extra Pages

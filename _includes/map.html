@@ -1,0 +1,37 @@
+{% assign map_id = include.id | default: "project-map" %}
+<figure class="map-figure">
+  <div id="{{ map_id }}" class="leaflet-map-box"></div>
+  {% if include.caption %}<figcaption>{{ include.caption }}</figcaption>{% endif %}
+</figure>
+<script>
+(function () {
+  const points = {{ site.data[include.data] | jsonify }};
+  const map = L.map({{ map_id | jsonify }});
+  L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
+    maxZoom: 19,
+    attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
+  }).addTo(map);
+  const markers = [];
+  (points || []).forEach(function (p) {
+    const lat = parseFloat(p.lat ?? p.latitude);
+    const lon = parseFloat(p.lon ?? p.lng ?? p.longitude);
+    if (!Number.isFinite(lat) || !Number.isFinite(lon)) return;
+    const popup = document.createElement("div");
+    const title = document.createElement("strong");
+    title.textContent = p.name || p.title || "Location";
+    popup.appendChild(title);
+    if (p.description) {
+      popup.appendChild(document.createElement("br"));
+      popup.appendChild(document.createTextNode(p.description));
+    }
+    markers.push(L.marker([lat, lon]).bindPopup(popup).addTo(map));
+  });
+  if (markers.length === 1) {
+    map.setView(markers[0].getLatLng(), 13);
+  } else if (markers.length > 1) {
+    map.fitBounds(L.featureGroup(markers).getBounds().pad(0.15));
+  } else {
+    map.setView([45.42, -75.69], 4);
+  }
+})();
+</script>

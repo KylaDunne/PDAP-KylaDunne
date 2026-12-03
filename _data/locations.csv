@@ -1,0 +1,4 @@
+name,lat,lon,description
+Site A,45.4215,-75.6972,32 records collected in pilot run
+Site B,45.4280,-75.6890,18 records; missing elevation data
+Site C,45.4150,-75.7050,41 records after cleaning
