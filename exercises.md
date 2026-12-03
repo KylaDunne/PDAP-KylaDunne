@@ -7,6 +7,8 @@ permalink: /exercises/
 
 A chronological log of practice exercises completed while building this project.
 
+Add a markdown file for each exercise or tutorial you tried which helped build your skills, and place it in the `_exercises` folder.
+
 {% for ex in site.exercises %}
 <article id="{{ ex.title | slugify }}" class="card">
   <h2>{{ ex.order }}. {{ ex.title }}</h2>
