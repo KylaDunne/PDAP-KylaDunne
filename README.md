@@ -57,10 +57,26 @@ Everything in this project is edited directly on GitHub—you do **not** need to
    ```
 5. Commit changes. It will automatically appear on your website's **6. Exercises** page.
 
-### Uploading data, scripts, or chart images
+### Uploading data, scripts, 3d models, or chart images
 1. Navigate into the target folder (for example `data/raw/`, `scripts/`, `tools/`, or `assets/images/`).
 2. Click **Add file → Upload files**, drag and drop your files, and click **Commit changes**.
 3. To update the findings table on your homepage, edit or replace `_data/findings_summary.csv` (making sure the column header names match what `index.md` expects).
+4. 25 MiB web-upload limit: GitHub’s browser Upload files tool rejects any single file larger than 25 MiB. Raw photogrammetry or CT-derived .glb models often exceed that.
+
+Copy, paste, and modify this line of code into any markdown file where you want a 3d model to go:
+
+```
+{% include model-viewer.html
+   file="your_model_file.glb"
+   alt="3D scan of a human thoracic vertebra (T5 or T6)"
+   caption="Figure 1: Interactive 3D mesh of human thoracic vertebra T5/T6 (drag to rotate, scroll to zoom)." %}
+````
+
+Copy, paste, and modify this line of code, changing only the FILE NAME as appropriate, to embed a chart or image:
+
+```
+![Chart description]({{ '/assets/images/my-chart.png' | relative_url }})
+```
 
 ---
 

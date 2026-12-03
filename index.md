@@ -38,7 +38,9 @@ Describe the raw data collected ([`data/raw/`]({{ site.github.repository_url }}/
 
 ## 4. Findings
 
-Summarize your findings below. This table is generated automatically from `_data/findings_summary.csv`:
+Summarize your findings in this section. 
+
+You might also wish to create a table summarizing your findings; the table below is generated automatically from `_data/findings_summary.csv` which you can modify as appropriate. If you don't want the table, delete its html from `index.md`:
 
 <table>
   <thead>
@@ -64,3 +66,12 @@ Summarize your findings below. This table is generated automatically from `_data
 -->
 
 </section>
+
+<!-- To add a 3d model on any of the .md pages, copy and paste this line (uncommented of course) where you want it:
+
+{% include model-viewer.html
+   file="your_model_file.glb"
+   alt="3D scan of a human thoracic vertebra (T5 or T6)"
+   caption="Figure 1: Interactive 3D mesh of human thoracic vertebra T5/T6 (drag to rotate, scroll to zoom)." %}
+
+-->

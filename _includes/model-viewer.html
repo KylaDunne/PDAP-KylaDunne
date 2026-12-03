@@ -1,0 +1,12 @@
+<figure class="model-figure">
+  <model-viewer
+  src="{{ '/assets/models/' | append: include.file | relative_url }}"
+  alt="{{ include.alt | default: 'Interactive 3D model' }}"
+  shadow-intensity="1"
+  camera-controls
+  auto-rotate
+  loading="lazy">
+  </model-viewer>
+  {% if include.caption %}<figcaption>{{ include.caption }}</figcaption>{% endif %}
+</figure>
+<script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.0.0/model-viewer.min.js"></script>
