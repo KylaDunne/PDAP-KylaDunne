@@ -1,4 +1,0 @@
-category,count,observation
-Sample A,42,Clear upward trend after filtering duplicates
-Sample B,19,Higher variance during weekend collection window
-Sample C,31,Incomplete metadata fields flagged during cleaning
