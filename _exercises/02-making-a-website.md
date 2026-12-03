@@ -1,6 +1,6 @@
 ---
 title: "02 Making a website"
-order: 1
+order: 2
 date: 2026-10-22
 skill: "static websites"
 ---
