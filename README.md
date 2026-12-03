@@ -80,6 +80,44 @@ Copy, paste, and modify this line of code, changing only the FILE NAME as approp
 
 ---
 
+## Going Further: Adding Extra Pages
+
+While your core findings should stay together on the one-page `index.md`, you can add extra standalone pages at any time for supplementary material (such as a data codebook, ethics statement, or extended appendix).
+
+### 1. Create a new `.md` file
+In GitHub, click **Add file → Create new file** and name it something descriptive (for example, `codebook.md` or `extras/ethics.md`).
+
+* **Do** save extra pages in the repository root or in a normal folder (like `extras/`).
+* **Do not** save them inside `tools/`, `scripts/`, or `data/` (which are excluded from the live website) or inside `_exercises/` (unless you want them compiled onto `/exercises/`).
+
+### 2. Add front matter at the top
+Start your new file with a short YAML front-matter block so Jekyll applies the site's layout, styling, and header/footer automatically:
+
+```markdown
+---
+title: "Data Codebook"
+permalink: /codebook/    # Optional: gives a clean URL instead of /codebook.html
+nav_title: "Codebook"    # Optional: include this only if you want it in the top menu
+---
+
+# Data Codebook
+
+Write your content in normal Markdown here...
+```
+
+*(Note: Leaving out `nav_title` keeps the page unlisted in the top navigation bar—visitors can still reach it via links from `index.md` or `paradata.md`.)*
+
+### 3. Link to your new page
+Inside `index.md`, `paradata.md`, or any exercise file, link directly to the `.md` filename using standard Markdown:
+
+```markdown
+For variable definitions, see the [Data Codebook](codebook.md).
+```
+
+GitHub Pages will automatically rewrite `codebook.md` to the live page URL (even when you set a custom `permalink:`).
+
+---
+
 ## Troubleshooting Your Live Site
 
 * **"I committed a change, why didn't my website update yet?"**
