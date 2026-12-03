@@ -8,9 +8,11 @@ skill: "webmapping"
 This code snippet:
 
 ```
+{raw}
 {% include map.html
    data="locations"
    caption="Figure 2: Collection sites plotted from _data/locations.csv (click markers for details)." %}
+{endraw}
 ```
 
 ...will read the file `locations.csv` in the `_data folder`. You can use that code snippet in any of the markdown files.
