@@ -1,0 +1,4 @@
+category,count,observation
+text corpus,459,30 topics over time calculated and visualized
+image corpus,1543,Visual similarity calculated via image embeddings
+scrapes,31,Scraped every day during October 2026
