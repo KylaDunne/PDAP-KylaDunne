@@ -1,19 +1,19 @@
 ---
 title: "02 Making a website"
 order: 2
-date: 2026-10-22
+date: 2026-12-05
 skill: "static websites"
 ---
 
 # Static Websites
 
-I followed the tutorial at...
+I followed the template given my Dr. Graham.
 
 
 ## Fails
 
-I found that I had trouble at step... and then realized that the tutorial assumed I already was familiar with the command line so...
+I had issues with failed workflows.
 
 ## Wins
 
-I was able to solve that problem by following the Programming Historian tutorial at ... which helped me get familiar enough with the command line that I could continue to...
+This was fixed after following the "troubleshooting your live site" steps in the template and noticing an unclosed quotation in _config.yml.
