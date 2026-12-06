@@ -1,6 +1,6 @@
 ---
-title: "02 Making a website"
-order: 2
+title: "06 Making a website"
+order: 6
 date: 2026-12-05
 skill: "static websites"
 ---
@@ -12,8 +12,10 @@ I followed the template given my Dr. Graham.
 
 ## Fails
 
-I had issues with failed workflows.
+I had issues with failed workflows at the start.
+I also tried to figure out how to input and display my 3D scans, GIS map, and various images.
 
 ## Wins
 
-This was fixed after following the "troubleshooting your live site" steps in the template and noticing an unclosed quotation in _config.yml.
+My failed workflows were fixed after following the "troubleshooting your live site" steps in the template and noticing an unclosed quotation in _config.yml.
+Through looking at the way Dr. Graham uploaded his 3D scan I was able to do the same with mine. The images were fairly similar.
