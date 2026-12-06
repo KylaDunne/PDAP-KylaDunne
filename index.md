@@ -10,7 +10,7 @@ title: "Communicating Findings"
 
 ## 1. Research Question
 
-State your question of interest clearly here. Why does it matter, and what scope did you set?
+Do locations of poster boards across campus have an effect on the amount of and content of posters put up? If so, what are the implications and/or associations of this in terms of campus life and society?
 
 </section>
 
