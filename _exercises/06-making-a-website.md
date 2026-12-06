@@ -18,4 +18,4 @@ I also tried to figure out how to input and display my 3D scans, GIS map, and va
 ## Wins
 
 My failed workflows were fixed after following the "troubleshooting your live site" steps in the template and noticing an unclosed quotation in _config.yml.
-Through looking at the way Dr. Graham uploaded his 3D scan I was able to do the same with mine. The images were fairly similar.
+Through looking at the way Dr. Graham uploaded his 3D scan I was able to do the same with mine. For the images I struggled a bit, but found a line of code in index.md designed to help.
