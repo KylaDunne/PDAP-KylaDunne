@@ -1,5 +1,5 @@
 ---
-title: "06 Making a website"
+title: "Making a website"
 order: 6
 date: 2026-12-05
 skill: "static websites"
