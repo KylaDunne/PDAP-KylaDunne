@@ -156,10 +156,10 @@ th {
 
 :root {
   --bg-cream: #FAF7F2;
-  --surface-sand: #F0EAE1;
+  --light-blue-bg: #B6CEDD;
   --accent-terracotta: #C86D51;
   --terracotta-dark: #A65238;
-  --accent-sage: #7A8B74;
+  --header: #334F61;
   --sage-light: #DCE3D9;
   --text-espresso: #332B26;
   --text-muted: #6B5E55;
@@ -172,7 +172,7 @@ html, body {
 
 /* Top navigation & headers */
 header, nav, .navbar, .site-header {
-  background-color: var(--accent-sage) !important;
+  background-color: var(--header) !important;
   color: #FFFFFF !important;
 }
 
@@ -208,13 +208,13 @@ button:hover, .btn:hover, .button:hover, input[type="submit"]:hover {
 
 /* Cards, boxes, & sections */
 .card, .box, .panel, article, section.alt {
-  background-color: var(--surface-sand);
+  background-color: var(--light-blue-bg);
   border-color: var(--sage-light);
 }
 
 /* Footer */
 footer, .site-footer {
-  background-color: var(--surface-sand) !important;
+  background-color: var(--light-blue-bg) !important;
   color: var(--text-muted) !important;
   border-top: 1px solid var(--sage-light);
 }
