@@ -7,7 +7,7 @@ skill: "static websites"
 
 # Static Websites
 
-I followed the template given my Dr. Graham.
+I followed the template given by Dr. Graham.
 
 
 ## Fails
