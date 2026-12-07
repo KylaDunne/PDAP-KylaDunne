@@ -15,7 +15,9 @@ This document records the decisions, obstacles, and consequences across every st
 * **Implications:** What your framing leaves *out*, and how it shapes what can be claimed.
 
 ## 2. Designing & Building the Collection Strategy / Tool
-* **Choices made:** Why this tool/instrument/platform instead of alternatives.
+* **Choices made:**
+* Original rough and raw data in separate repo - shared with Dr. Graham so as to respect Openness and allow transparency and continuing exploration with data I did not process or include within my final website.
+* Why this tool/instrument/platform instead of alternatives.
 * **Issues encountered:** Rate limits, UI changes, schema mismatches, ethical/privacy constraints.
 * **Implications:** What biases or blind spots the tool introduces into the dataset.
 
