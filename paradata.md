@@ -24,6 +24,8 @@ This document records the decisions, obstacles, and consequences across every st
 ## 3. Collecting & Transforming the Data
 * **Choices made:** Cleaning rules (missing values, deduplication, categorization, encodings).
 * **Issues encountered:** Malformed records, edge cases, lost precision during transformation.
+* Duplicate posters became an issue, especially when they technically are the same, but slightly different in form - do I then consider them the same poster and count their appearances twice, or consider their being created twice in different ways as perhaps an inclination to their importance on their board?
+* Large large amount of posters. Realized I should consider each one when doing my chi-phi test, used a code in R to make this easier and not do as much tedious work by hand. This hopefully also makes it easier to replicate in the future and follow along.
 * **Implications:** How transformation decisions alter counts, distributions, or interpretation.
 
 ## 4. Communicating Findings on a One-Page Website
