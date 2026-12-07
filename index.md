@@ -70,10 +70,10 @@ The findings all in all seem to show that there are very distinct posters throug
 ![Chart description]({{ '/assets/images/Network6.png' | relative_url }})
 
 ![Chart description]({{ '/assets/images/force_layout_visualization_boards.png' | relative_url }})
-![Chart description]({{ '/assets/images/force_layout_visualization_bitartite.png' | relative_url }})
+![Chart description]({{ '/assets/images/force_layout_visualization_bipartite.png' | relative_url }})
 
-![Chart description]({{ '/assets/images/network_metrics_boards' | relative_url }})
-![Chart description]({{ '/assets/images/network_metrics_posters.png' | relative_url }})
+![Chart description]({{ '/assets/images/network_metrics_boards.csv' | relative_url }})
+![Chart description]({{ '/assets/images/network_metrics_posters.csv' | relative_url }})
 
 
 You might also wish to create a table summarizing your findings; the table below is generated automatically from `_data/findings_summary.csv` which you can modify as appropriate. If you don't want the table, delete its html from `index.md`:
