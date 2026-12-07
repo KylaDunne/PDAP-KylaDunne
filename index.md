@@ -47,7 +47,7 @@ Communicate your findings in this section.
 ![Chart description]({{ '/assets/images/Network4.png' | relative_url }})
 
 10 Communities - modularity 0.767
-
+This indicates strong evidence of community, as the modularity is larger that 0.3.
 
 ![Chart description]({{ '/assets/images/Network5.png' | relative_url }})
 ![Chart description]({{ '/assets/images/Network6.png' | relative_url }})
