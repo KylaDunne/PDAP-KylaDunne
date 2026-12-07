@@ -44,6 +44,8 @@ Communicate your findings in this section.
 ![Chart description]({{ '/assets/images/Network2.png' | relative_url }}) 
 ![Chart description]({{ '/assets/images/Network3.png' | relative_url }})
 ![Chart description]({{ '/assets/images/Network4.png' | relative_url }})
+
+10 Communities - modularity 0.767
 ![Chart description]({{ '/assets/images/Network5.png' | relative_url }})
 ![Chart description]({{ '/assets/images/Network6.png' | relative_url }})
 
