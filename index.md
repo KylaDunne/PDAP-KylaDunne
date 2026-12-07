@@ -74,26 +74,3 @@ The findings all in all seem to show that there are very distinct posters throug
 
 ![Chart description]({{ '/assets/images/network_metrics_boards.csv' | relative_url }})
 ![Chart description]({{ '/assets/images/network_metrics_posters.csv' | relative_url }})
-
-
-You might also wish to create a table summarizing your findings; the table below is generated automatically from `_data/findings_summary.csv` which you can modify as appropriate. If you don't want the table, delete its html from `index.md`:
-
-<table>
-  <thead>
-    <tr>
-      <th>Category</th>
-      <th>Count</th>
-      <th>Key Observation</th>
-    </tr>
-  </thead>
-  <tbody>
-    {% for row in site.data.findings_summary %}
-    <tr>
-      <td>{{ row.category }}</td>
-      <td>{{ row.count }}</td>
-      <td>{{ row.observation }}</td>
-    </tr>
-    {% endfor %}
-  </tbody>
-</table>
-</section>
