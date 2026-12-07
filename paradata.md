@@ -28,7 +28,15 @@ This document records the decisions, obstacles, and consequences across every st
 
 ## 4. Communicating Findings on a One-Page Website
 * **Choices made:** Visual hierarchy, what was included vs. omitted for clarity, accessibility choices.
-* Integrate Fair and care principles
 * Did not want to include photos of the specific posters as they were possibly put up with the idea that the location is "safe", others contain names and numbers. But it is available to Dr. Graham as both locations are ones he would potentially be able to walk past.
+* Also did not delete data I processed and did not end up using in case future academics or others wish to interact with the data in a way I did not.
+* Integrate Fair and care principles:
+* Tried to present data and metadata as findable as possible, clarity was very important to me
+* the template given by Dr. Graham allows for lots of accesability with the provided hyperlinks and the repository containing raw, processed, data. As well as the ipbyn used to create the processed data with comments explaining each step.
+* The template uses Interoperable language so as to make it easier for students, but also helps satisfy the I aspect of Fair principles
+* Tried to document data well, all data is from me and so is available to be used (no usage license needed)
 * **Issues encountered:** Layout, Jekyll/Markdown rendering, or GitHub Pages deployment challenges.
+* Layout issues
+* embedding images, 3d scans, gis!!,findings summary.csv proved very upsetting, it wouldn't show my data when I changed to my own findings.
 * **Implications:** How presentation choices steer reader takeaways (and potential oversimplifications).
+* Tried to present the images and graphs first and then analyzation so as to provide an intentional route of discovery and thought rather than spoon feeding and/or influencing the reader before they have the option to consider their own ideas first.
