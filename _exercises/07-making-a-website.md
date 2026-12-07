@@ -3,6 +3,7 @@ title: "Making a website"
 order: 7
 date: 2026-12-05
 skill: "static websites"
+notes: I created a static website to display my findings and process.
 ---
 
 # Static Websites
