@@ -1,4 +1,4 @@
-category,count,observation
-text corpus,459,"30 topics over time calculated and visualized, demonstrating that a topic we might call 'issues in data viz' emerged early and dominated later years"
-image corpus,1543,"Visual similarity calculated via image embeddings, showing six distinct clusters that correlate with topics 5, 4, and 3 (in their metadata)"
-scrapes,31,"Scraped every day during October 2026"
+Statistic test,Value,Implication,
+Chi,X<sup>2,"30 topics over time calculated and visualized, demonstrating that a topic we might call 'issues in data viz' emerged early and dominated later years"
+Phi,corpus,1543,"Visual similarity calculated via image embeddings, showing six distinct clusters that correlate with topics 5, 4, and 3 (in their metadata)"
+Amount of Communities,31,"Scraped every day during October 2026"
