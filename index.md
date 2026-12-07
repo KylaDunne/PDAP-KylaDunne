@@ -10,7 +10,8 @@ title: "Communicating Findings"
 
 ## 1. Research Question
 
-Do locations of poster boards across campus have an effect on the amount of and content of posters put up? If so, what are the implications and/or associations of this in terms of campus life and society?
+Do locations of poster boards across campus have an effect on the amount of posters put up? How do posters map a connection between building. If so, what are the implications and/or associations of this in terms of campus life and society?
+This one page website showcasing my findings compares poster boards and their contents from the Math department of Hertzberg and the Humanities department of Paterson.
 
 </section>
 
