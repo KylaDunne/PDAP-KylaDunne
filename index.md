@@ -39,7 +39,7 @@ Describe the raw data collected ([`data/raw/`]({{ site.github.repository_url }}/
 
 ## 4. Findings
 
-Communicate your findings in this section. 
+After completing network analysis and statistical methods of examining this data, the following displays were created to show existing connections between the posters and boards of Hertzberg and Patterson:
 
 
 ![Chart description]({{ '/assets/images/Network1.png' | relative_url }})
@@ -62,6 +62,13 @@ The findings all in all seem to show that there are very distinct posters throug
 ![Chart description]({{ '/assets/images/Network5.png' | relative_url }})
 ![Chart description]({{ '/assets/images/Network6.png' | relative_url }})
 
+![Chart description]({{ '/assets/images/force_layout_visualization_boards.png' | relative_url }})
+![Chart description]({{ '/assets/images/force_layout_visualization_bitartite.png' | relative_url }})
+
+![Chart description]({{ '/assets/images/network_metrics_boards' | relative_url }})
+![Chart description]({{ '/assets/images/network_metrics_posters.png' | relative_url }})
+
+
 You might also wish to create a table summarizing your findings; the table below is generated automatically from `_data/findings_summary.csv` which you can modify as appropriate. If you don't want the table, delete its html from `index.md`:
 
 <table>
@@ -82,18 +89,4 @@ You might also wish to create a table summarizing your findings; the table below
     {% endfor %}
   </tbody>
 </table>
-
-<!-- To add a chart uploaded to assets/images/, uncomment and update the filename:
-![Chart description]({{ '/assets/images/my-chart.png' | relative_url }})
--->
-
 </section>
-
-<!-- To add a 3d model on any of the .md pages, copy and paste this line (uncommented of course) where you want it:
-
-{% include model-viewer.html
-   file="your_model_file.glb"
-   alt="3D scan of a human thoracic vertebra (T5 or T6)"
-   caption="Figure 1: Interactive 3D mesh of human thoracic vertebra T5/T6 (drag to rotate, scroll to zoom)." %}
-
--->
