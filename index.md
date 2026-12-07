@@ -11,13 +11,14 @@ title: "Communicating Findings"
 ## 1. Research Question
 
 Do locations of poster boards across campus have an effect on the amount of posters put up? How do posters map a connection between building. If so, what are the implications and/or associations of this in terms of campus life and society?
-This one page website showcasing my findings compares poster boards and their contents from the Math department of Hertzberg and the Humanities department of Paterson.
 
 </section>
 
 <section id="strategy" class="section-block" markdown="1">
 
 ## 2. Data Collection Strategy & Tool
+
+This one page website showcases my findings formulating a bipartite network between two types of nodes: boards and posters, from the Math department of Hertzberg and the Humanities department of Paterson. After taking pictures of each board, I created a node for each board, ensuring I included the building they lived in as a 
 
 Explain how you designed and built your collection strategy/tool (stored in [`tools/`]({{ site.github.repository_url }}/tree/{{ site.github.source.branch | default: 'main' }}/tools)).
 
@@ -31,7 +32,13 @@ Explain how you designed and built your collection strategy/tool (stored in [`to
 
 ## 3. Data Collection & Transformation
 
-Describe the raw data collected ([`data/raw/`]({{ site.github.repository_url }}/tree/{{ site.github.source.branch | default: 'main' }}/data/raw)) and how your transformation workflow ([`scripts/`]({{ site.github.repository_url }}/tree/{{ site.github.source.branch | default: 'main' }}/scripts)) produced [`_data/findings_summary.csv`]({{ site.github.repository_url }}/blob/{{ site.github.source.branch | default: 'main' }}/_data/findings_summary.csv).
+The raw data collected ([`data/raw/`]({{ site.github.repository_url }}/tree/{{ site.github.source.branch | default: 'main' }}/data/raw)) contains photos of each board, for my own reference while creating my nodes and edges files which can be found in (['data/processed/']({{site.github.repository_url}}/tree/{{ site.github.source.branch | default: 'main' }}/data/processed)).
+Also included in (['data/processed/']({{site.github.repository_url}}/tree/{{ site.github.source.branch | default: 'main' }}/data/processed)), are ipynb files of the R code used to compute network analysis, statistical computations, and create the visualizations located in (['assets/images/']({{site.github.repository_url}}/tree/{{ site.github.source.branch | default: 'main' }}/assets/images)) to display these findings. I also used the Network Navigator website with my nodes.csv as a bipartite network in order to gain more specific and labelled visualizations and information on specific posters and boards.
+
+
+
+
+and how your transformation workflow ([`scripts/`]({{ site.github.repository_url }}/tree/{{ site.github.source.branch | default: 'main' }}/scripts)) produced [`_data/findings_summary.csv`]({{ site.github.repository_url }}/blob/{{ site.github.source.branch | default: 'main' }}/_data/findings_summary.csv).
 
 </section>
 
