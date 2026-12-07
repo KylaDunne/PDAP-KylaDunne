@@ -3,6 +3,7 @@ title: "Utilizing Playfulness in Archaeology"
 order: 6
 date: 2026-11-29
 skill: "Playful interaction with archaeological and academic work"
+notes: I attempted to not get bogged down with the idea of an academic website and had fun choosing colours and designing my website.
 ---
 
 <a href="files/"11.30.2026, 5.13.37 PM Twine Archive.html" download>Download File</a>
