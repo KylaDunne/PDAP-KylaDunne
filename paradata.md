@@ -28,5 +28,6 @@ This document records the decisions, obstacles, and consequences across every st
 
 ## 4. Communicating Findings on a One-Page Website
 * **Choices made:** Visual hierarchy, what was included vs. omitted for clarity, accessibility choices.
+* Integrate Fair and care principles
 * **Issues encountered:** Layout, Jekyll/Markdown rendering, or GitHub Pages deployment challenges.
 * **Implications:** How presentation choices steer reader takeaways (and potential oversimplifications).
