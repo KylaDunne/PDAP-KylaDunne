@@ -48,11 +48,25 @@ and how your transformation workflow ([`scripts/`]({{ site.github.repository_url
 
 After completing network analysis and statistical methods of examining this data, the following displays were created to show existing connections between the posters and boards of Hertzberg and Patterson:
 
+Statistical analysis comparing the two buildings shows incredibly strong separation between the content on the boards and provided the following values:
+* Chi-Square value of 93.995 with 1 degree of freedom
+* P-value < 2.2e^-16
+* Phi-Coefficient value of -0.9244
 
-![Chart description]({{ '/assets/images/Network1.png' | relative_url }})
-![Chart description]({{ '/assets/images/Network2.png' | relative_url }}) 
-![Chart description]({{ '/assets/images/Network3.png' | relative_url }})
+Comparing all this data gives a fairly clear picture that the behaviour of poster boards, in this circumstance, is absolutely localized, and although network analysis below will show connections, the two buildings are almost completely separate networks in regards to the posters displayed.
+
+# Betweenness 
 ![Chart description]({{ '/assets/images/Network4.png' | relative_url }})
+![Chart description]({{ '/assets/images/Network3.png' | relative_url }})
+
+# Closeness
+![Chart description]({{ '/assets/images/Network2.png' | relative_url }}) 
+![Chart description]({{ '/assets/images/Network1.png' | relative_url }})
+# Communities
+Distribution of Community Sizes
+![Chart description]({{ '/assets/images/Network6.png' | relative_url }})
+![Chart description]({{ '/assets/images/Network5.png' | relative_url }})
+
 
 10 Communities - modularity 0.767
 This indicates strong evidence of community, as the modularity is larger that 0.3.
@@ -65,9 +79,6 @@ p-value < 2.2e-16
 Phi coefficient = -0.9244
 
 The findings all in all seem to show that there are very distinct posters through each building, and not much crossover.
-
-![Chart description]({{ '/assets/images/Network5.png' | relative_url }})
-![Chart description]({{ '/assets/images/Network6.png' | relative_url }})
 
 ![Chart description]({{ '/assets/images/force_layout_visualization_boards.png' | relative_url }})
 ![Chart description]({{ '/assets/images/force_layout_visualization_bipartite.png' | relative_url }})
