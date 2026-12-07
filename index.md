@@ -40,6 +40,13 @@ Describe the raw data collected ([`data/raw/`]({{ site.github.repository_url }}/
 
 Communicate your findings in this section. 
 
+![Chart description]({{ '/assets/images/Network1.png' | relative_url }})
+![Chart description]({{ '/assets/images/Network2.png' | relative_url }}) 
+![Chart description]({{ '/assets/images/Network3.png' | relative_url }})
+![Chart description]({{ '/assets/images/Network4.png' | relative_url }})
+![Chart description]({{ '/assets/images/Network5.png' | relative_url }})
+![Chart description]({{ '/assets/images/Network6.png' | relative_url }})
+
 You might also wish to create a table summarizing your findings; the table below is generated automatically from `_data/findings_summary.csv` which you can modify as appropriate. If you don't want the table, delete its html from `index.md`:
 
 <table>
