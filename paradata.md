@@ -15,13 +15,10 @@ Learning about network analyses really shaped the final definition of this resea
 I wish I had figured out how to represent each poster better, rather than having to choose which were "worthy" enough to define in my website. I am happy that the network analysis provided a metric with which to very easily point out the most important ones to my question, but would have preferred to be able to map between themes as well.
 
 ## 2. Designing & Building the Collection Strategy / Tool
-In order to respect openness and allow transparency and the continuing exploration with data I did not process or include within my final website, all of the original rough and raw data, used and unused, are available in my separate repo which is available to Dr. Graham titled PDAP_Kyla_Dunne_Hist3000. As 
-
-* **Choices made:**
-* Original rough and raw data in separate repo - shared with Dr. Graham so as to respect Openness and allow transparency and continuing exploration with data I did not process or include within my final website.
-* Why this tool/instrument/platform instead of alternatives.
-* **Issues encountered:** Rate limits, UI changes, schema mismatches, ethical/privacy constraints.
-* **Implications:** What biases or blind spots the tool introduces into the dataset.
+In order to respect openness and allow transparency and the continuing exploration with data I did not process or include within my final website, all of the original rough and raw data, used and unused, are available in my separate repo which is available to Dr. Graham titled PDAP_Kyla_Dunne_Hist3000.
+In terms of the tools chosen, specifically coding in R, Network Navigator, and Dr. Graham's website template, I really feel like each worked perfectly. I really enjoyed the visual aspect of R, and the way I could narrow down exactly what I wanted from it, while Network Navigator allowed me to see which points on graphs related to which nodes, and gave not only metrics, but also very helpful descriptions below in case I ever got confused. I would have been very unhappy if I had chosen one or the other for my network analysis as I feel like they each excelled in the areas the other fell short in.
+I of course ran in to several issues when coding in R, but my logs from earlier in the course helped immensely as I was mostly tackling areas we had covered in previous exercises.
+I do definitely wonder if there are intrinsic biases in coding with R, or baked in to the Network Navigation website, although since I put together my own code, with a lot of help from Dr. Graham's snippets from exercises, and provided my own csv files, I imagine the biases included in the findings are mostly mine.
 
 ## 3. Collecting & Transforming the Data
 One of the largest issues in collecting and transforming the data ended up being the most important parts. Duplicate posters reveal importance in the content, and ultimately lead to the vital connections between the two buildings, but were a bit of a headache when tackling as nodes.
