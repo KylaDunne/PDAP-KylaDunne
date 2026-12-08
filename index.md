@@ -83,5 +83,6 @@ After this process, the four posters which are common between the two buildings 
 * P27 = An Equity Services announcement about sexual violence
 * P28 = CUPE 4600 Labour Union Orientation
 * P32 = Support for Students in Distress
+
 Clearly these are posters whos' intended audience spans quite widely. Looking again at the nodes.csv file the Hertzberg boards connected by the posters are intended for Graduate students and those seeking employment, and the Paterson boards include an unlabeled one, a board intended for Greek and Roman students, and a board labeled "Safety News".
 To me it makes sense that these posters would appear on the boards mentioned in Hertzberg, as the audience of those boards are most likely some of the more stressed students, but the wider variety, as well as the existence of a "Safety Board" in Paterson could potentially showcase a larger intention to help all students.
