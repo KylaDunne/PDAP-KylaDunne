@@ -2,7 +2,7 @@
 title: "3D scans"
 order: 2
 date: 2026-10-09
-skill: "Creating 3D scans in Polycam - I had originally wanted to use 3D scanning but realized it was inefficient and unneeded for this project."
+skill: "Creating 3D scans in Polycam. I had originally wanted to use 3D scanning but realized it was inefficient and unneeded for this project."
 ---
 
 {% include model-viewer.html file="Ceramic 3D Model (1).glb" alt="A ceramic for 3D scanning during the Billings' field trip" caption="Figure 1: A ceramic for 3D scanning during the Billings' field trip (drag to rotate, scroll to zoom)." %}
