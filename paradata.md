@@ -14,11 +14,9 @@ In week one of our course I decided to do something connecting to posters as I f
 Learning about network analyses really shaped the final definition of this research question, as did obtaining as much data as possible and seeing where the questions I found myself asking lead.
 I wish I had figured out how to represent each poster better, rather than having to choose which were "worthy" enough to define in my website. I am happy that the network analysis provided a metric with which to very easily point out the most important ones to my question, but would have preferred to be able to map between themes as well.
 
-* **Choices made:** How and why you narrowed or reframed your initial idea.
-* **Issues encountered:** Ambiguities, scope creep, or conceptual challenges.
-* **Implications:** What your framing leaves *out*, and how it shapes what can be claimed.
-
 ## 2. Designing & Building the Collection Strategy / Tool
+In order to respect openness and allow transparency and the continuing exploration with data I did not process or include within my final website, all of the original rough and raw data, used and unused, are available in my separate repo which is available to Dr. Graham titled PDAP_Kyla_Dunne_Hist3000. As 
+
 * **Choices made:**
 * Original rough and raw data in separate repo - shared with Dr. Graham so as to respect Openness and allow transparency and continuing exploration with data I did not process or include within my final website.
 * Why this tool/instrument/platform instead of alternatives.
@@ -32,16 +30,14 @@ Another difficulty was the large amount of posters. I realized I should consider
 In my Strategy and Data sections I tried to detail how exactly I defined everything so as to allow my unintentional biases in my interpretations and data collection to not be repeated if the steps are followed by another. I am very staunch in my belief that every piece of work, no matter the discipline, contains a human element which effects the work, and so the best I can do is hopefully document enough so that my biases do not become a part of the process, but rather can be seen as my individual interpretation.
 
 ## 4. Communicating Findings on a One-Page Website
-* **Choices made:** Visual hierarchy, what was included vs. omitted for clarity, accessibility choices.
-* Did not want to include photos of the specific posters as they were possibly put up with the idea that the location is "safe", others contain names and numbers. But it is available to Dr. Graham as both locations are ones he would potentially be able to walk past.
-* Also did not delete data I processed and did not end up using in case future academics or others wish to interact with the data in a way I did not.
+In terms of the visual hierarchy, I considered what was spoken about in class in terms of intentional paths created for a specific experience. For this reason I tried to present the images and graphs first and then the analyzation so as to provide an intentional route of discovery and thought rather than spoon feeding and/or influencing the reader before they have the option to consider their own ideas first.
+I omitted quite a bit, leaving links to folders in which certain data sets were placed rather than in a form on the front-facing website, so as to keep it clean and easy to navigate. I also did not want to include photos of the specific posters as they were possibly put up with the idea that the location is "safe", and others contain names and numbers. The photos are available in the raw data folder, of which Dr. Graham has access, as both locations are ones he would potentially be able to walk past.
+I did not delete the repository which was created before this website, nor the data that I did not end up using, raw or processed, in case they are helpful for future projects. This repository has Dr. Graham as a collaborator.
+In terms of FAIR/CARE principles, I attempted to follow them as best as possible.
+* F - I tried to present data and metadata as clearly as possible, and offered hyperlinks to whatever I was referencing at every point if the data was not already there.
+* A - The template given by Dr. Graham allows for lots of accesability with the provided hyperlinks and the repository containing raw, processed, data. As well as the ipbyn used to create the processed data with comments explaining each step.
+* I - The template uses Interoperable language so as to make it easier for students, but also helps satisfy the I aspect of Fair principles.
 * Integrate Fair and care principles:
 * Tried to present data and metadata as findable as possible, clarity was very important to me
 * the template given by Dr. Graham allows for lots of accesability with the provided hyperlinks and the repository containing raw, processed, data. As well as the ipbyn used to create the processed data with comments explaining each step.
-* The template uses Interoperable language so as to make it easier for students, but also helps satisfy the I aspect of Fair principles
-* Tried to document data well, all data is from me and so is available to be used (no usage license needed)
-* **Issues encountered:** Layout, Jekyll/Markdown rendering, or GitHub Pages deployment challenges.
-* Layout issues
-* embedding images, 3d scans, gis!!,findings summary.csv proved very upsetting, it wouldn't show my data when I changed to my own findings.
-* **Implications:** How presentation choices steer reader takeaways (and potential oversimplifications).
-* Tried to present the images and graphs first and then analyzation so as to provide an intentional route of discovery and thought rather than spoon feeding and/or influencing the reader before they have the option to consider their own ideas first.
+* R - Tried to document data well, all data is from me and so is available to be used (no usage license needed)
