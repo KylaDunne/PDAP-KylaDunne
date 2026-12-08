@@ -18,7 +18,7 @@ Do locations of poster boards across campus have an effect on the amount of post
 
 ## 2. Data Collection Strategy & Tool
 
-This one page website showcases my findings formulating a bipartite network between two types of nodes: boards and posters, from the Math department of Hertzberg and the Humanities department of Paterson. After taking pictures of each board, I created a node for each board, ensuring I included the building they lived in as an attribute, so as to be able to map connections between the Hertzberg and Paterson.
+This one page website showcases my findings formulating a bipartite network between two types of nodes: boards and posters, from the Math department of Hertzberg and the Humanities department of Paterson. After taking pictures of each board, I created a node for each board, ensuring I included the building they lived in as an attribute, so as to be able to map connections between Hertzberg and Paterson.
 
 As a bipartite system, there were two types of nodes: boards, and posters. For each node I included the attributes:
 * id: the name by which I would refer to them
@@ -87,5 +87,5 @@ After this process, the four posters which are common between the two buildings 
 * P28 = CUPE 4600 Labour Union Orientation
 * P32 = Support for Students in Distress
 
-Clearly these are posters whos' intended audience spans quite widely. Looking again at the nodes.csv file the Hertzberg boards connected by the posters are intended for Graduate students and those seeking employment, and the Paterson boards include an unlabeled one, a board intended for Greek and Roman students, and a board labeled "Safety News".
-To me it makes sense that these posters would appear on the boards mentioned in Hertzberg, as the audience of those boards are most likely some of the more stressed students, but the wider variety, as well as the existence of a "Safety Board" in Paterson could potentially showcase a larger intention to help all students.
+Clearly these are posters whose intended audience spans quite widely. Looking again at the nodes.csv file the Hertzberg boards connected by the posters are intended for Graduate students and those seeking employment, and the Paterson boards include an unlabeled one, a board intended for Greek and Roman students, and a board labeled "Safety News".
+To me it makes sense that these posters would appear on the boards mentioned in Hertzberg, as the audience of those boards are most likely some of the more stressed students. The wider variety of types of boards that these posters are placed on, as well as the existence of a "Safety Board" in Paterson could potentially showcase a larger intention to help all students, or alternatively, more of a focus on interacting with boards as a whole. This is very likely, as although the space for the math department is larger, there are two more boards for the humanities.
