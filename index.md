@@ -10,7 +10,7 @@ title: "Communicating Findings"
 
 ## 1. Research Question
 
-Do locations of poster boards across campus have an effect on the amount of posters put up? How do posters map a connection between building. If so, what are the implications and/or associations of this in terms of campus life and society?
+Do locations of poster boards across campus have an effect on the amount of posters put up? How do posters map a connection between buildings?
 
 </section>
 
