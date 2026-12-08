@@ -18,27 +18,25 @@ Do locations of poster boards across campus have an effect on the amount of post
 
 ## 2. Data Collection Strategy & Tool
 
-This one page website showcases my findings formulating a bipartite network between two types of nodes: boards and posters, from the Math department of Hertzberg and the Humanities department of Paterson. After taking pictures of each board, I created a node for each board, ensuring I included the building they lived in as a 
+This one page website showcases my findings formulating a bipartite network between two types of nodes: boards and posters, from the Math department of Hertzberg and the Humanities department of Paterson. After taking pictures of each board, I created a node for each board, ensuring I included the building they lived in as an attribute, so as to be able to map connections between the Hertzberg and Paterson.
 
-Explain how you designed and built your collection strategy/tool (stored in [`tools/`]({{ site.github.repository_url }}/tree/{{ site.github.source.branch | default: 'main' }}/tools)).
+As a bipartite system, there were two types of nodes: boards, and posters. For each node I included the attributes:
+* id: the name by which I would refer to them
+* type: poster or board
+* building: only applicable for boards, NA was inputted for posters
+* label: a short description of the posters, and the label on boards (if applicable)
 
-* **Source / target:** ...
-* **Tool built:** ...
-* **Collection rules / scope:** ...
-
-</section>
+Afterwards I created the edges.csv file which consisted of two columns (from,to) and mapped each location of each poster, allowing multiple lines for posters which appeared more than once.
 
 <section id="data" class="section-block" markdown="1">
 
 ## 3. Data Collection & Transformation
 
-The raw data collected ([`data/raw/`]({{ site.github.repository_url }}/tree/{{ site.github.source.branch | default: 'main' }}/data/raw)) contains photos of each board, for my own reference while creating my nodes and edges files which can be found in (['data/processed/']({{site.github.repository_url}}/tree/{{ site.github.source.branch | default: 'main' }}/data/processed)).
-Also included in (['data/processed/']({{site.github.repository_url}}/tree/{{ site.github.source.branch | default: 'main' }}/data/processed)), are ipynb files of the R code used to compute network analysis, statistical computations, and create the visualizations located in (['assets/images/']({{site.github.repository_url}}/tree/{{ site.github.source.branch | default: 'main' }}/assets/images)) to display these findings. I also used the Network Navigator website with my nodes.csv as a bipartite network in order to gain more specific and labelled visualizations and information on specific posters and boards.
+The raw data collected ([`data/raw/`]({{ site.github.repository_url }}/tree/{{ site.github.source.branch | default: 'main' }}/data/raw)) contains photos of each board, for my own reference while creating my nodes and edges files which have been discussed above and can be found in (['data/processed/']({{site.github.repository_url}}/tree/{{ site.github.source.branch | default: 'main' }}/data/processed)).
+Also included in (['data/processed/']({{site.github.repository_url}}/tree/{{ site.github.source.branch | default: 'main' }}/data/processed)), are ipynb files of the R code used to compute network analysis, statistical computations, and create the visualizations located in (['assets/images/']({{site.github.repository_url}}/tree/{{ site.github.source.branch | default: 'main' }}/assets/images)) to display these findings.
+I also used the Network Navigator website with my edges.csv as a bipartite network in order to gain more specific and labelled visualizations and information on specific posters and boards. The metrics created by this website are again available in (['data/processed/']({{site.github.repository_url}}/tree/{{ site.github.source.branch | default: 'main' }}/data/processed)).
 
-
-
-
-and how your transformation workflow ([`scripts/`]({{ site.github.repository_url }}/tree/{{ site.github.source.branch | default: 'main' }}/scripts)) produced [`_data/findings_summary.csv`]({{ site.github.repository_url }}/blob/{{ site.github.source.branch | default: 'main' }}/_data/findings_summary.csv).
+In order to do the statistical analysis and network analysis I wished, each poster needed to be considered, so I used more code in R to shorten that work, as it would have been incredibly tedious otherwise.
 
 </section>
 
@@ -58,10 +56,15 @@ Comparing all this data gives a fairly clear picture that the behaviour of poste
 # Betweenness 
 ![Chart description]({{ '/assets/images/Network4.png' | relative_url }})
 ![Chart description]({{ '/assets/images/Network3.png' | relative_url }})
+The right-skew of this chart shows, as the visualizations will continue to show, that most nodes have a low betweeness centrality with a very small few being high. This will be discussed more below when touching on the connections between buildings.
+
+Network Navigator, in the metrics which are available in (['data/processed/']({{site.github.repository_url}}/tree/{{ site.github.source.branch | default: 'main' }}/data/processed)), shows that the posters which have betweeness centrality greater than 0 are the same posters which have a clustering coefficient less than 1. This indicates that the network is orgaized into closed, tight, groups which are linked by a very small amount of posters.
 
 # Closeness
 ![Chart description]({{ '/assets/images/Network2.png' | relative_url }}) 
 ![Chart description]({{ '/assets/images/Network1.png' | relative_url }})
+
+These charts yet again show this narrative that most posters and boards are distinct from each other, with small, tight clusters, but that there are a few bridges which we will be able to directly relate to the common posters in the last section below.
 
 # Communities
 Coding in R produces 10 as the number of communities formed in this data set, with a modularity of 0.767.
