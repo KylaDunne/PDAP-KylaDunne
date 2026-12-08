@@ -4,8 +4,9 @@ title: "Tools and Data Collection"
 
 # Intro
 
-Tools used - all found
-You can use this page to describe the tools/data collection methods and strategies you used.
-Tools:
-- R code to create visual representations of networks and graphs for distributions, communities, etc.
-- R code to create statistical graphs.
+Tools used:
+* R code
+*   This was used in a variety of ways. The first of which was to shorten the task of considering each individual poster as a variable in which to do statistical analysis in the form of Chi-squared and Phi calculations.
+*   I also used R code to compute network analyses as we did in class, as well as create visualizations which have been used in the Findings portion of my website.
+* Network Navigator
+*   This was used to create visualizations, and get metrics for specific nodes. This allowed me to figure out which posters connected between buildings, and which boards were connected.
