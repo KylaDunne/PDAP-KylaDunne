@@ -71,17 +71,5 @@ Distribution of Community Sizes
 10 Communities - modularity 0.767
 This indicates strong evidence of community, as the modularity is larger that 0.3.
 
-When doing a Chi-Phi test to determine how distinct posters are across the buildings.
-X-squared = 93.995
-df = 1
-p-value < 2.2e-16
-- implied statistical significance
-Phi coefficient = -0.9244
-
-The findings all in all seem to show that there are very distinct posters through each building, and not much crossover.
-
 ![Chart description]({{ '/assets/images/force_layout_visualization_boards.png' | relative_url }})
 ![Chart description]({{ '/assets/images/force_layout_visualization_bipartite.png' | relative_url }})
-
-![Chart description]({{ '/assets/images/network_metrics_boards.csv' | relative_url }})
-![Chart description]({{ '/assets/images/network_metrics_posters.csv' | relative_url }})
