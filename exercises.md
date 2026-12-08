@@ -5,7 +5,7 @@ permalink: /exercises/
 
 # Practice-Based Skill-Building Exercises
 
-Listed here are a selection of the many exercises completed this term which were used to build skills for this project, as well as helped me personally gain more clarity in which to reflect upon and think about the methods, theories, data, and finally the findings during this project.
+Listed here are a selection of the many exercises completed this term which were used to build skills for this project, as well as helped me personally gain more clarity in which to reflect upon and think about the methods, theories, data, and finally the findings of this project.
 
 
 {% for ex in site.exercises %}
