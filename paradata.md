@@ -37,7 +37,4 @@ In terms of FAIR/CARE principles, I attempted to follow them as best as possible
 * F - I tried to present data and metadata as clearly as possible, and offered hyperlinks to whatever I was referencing at every point if the data was not already there.
 * A - The template given by Dr. Graham allows for lots of accesability with the provided hyperlinks and the repository containing raw, processed, data. As well as the ipbyn used to create the processed data with comments explaining each step.
 * I - The template uses Interoperable language so as to make it easier for students, but also helps satisfy the I aspect of Fair principles.
-* Integrate Fair and care principles:
-* Tried to present data and metadata as findable as possible, clarity was very important to me
-* the template given by Dr. Graham allows for lots of accesability with the provided hyperlinks and the repository containing raw, processed, data. As well as the ipbyn used to create the processed data with comments explaining each step.
 * R - Tried to document data well, all data is from me and so is available to be used (no usage license needed)
